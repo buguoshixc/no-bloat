@@ -1,0 +1,19 @@
+{
+  "name": "no-bloat",
+  "version": "0.1.0",
+  "description": "Enforce minimalist engineering: prioritize deleting and reusing code, reject single-use abstractions and unapproved dependencies, and audit diffs.",
+  "author": {
+    "name": "buguoshixc",
+    "url": "https://github.com/buguoshixc"
+  },
+  "homepage": "https://github.com/buguoshixc/no-bloat",
+  "repository": "https://github.com/buguoshixc/no-bloat",
+  "license": "MIT",
+  "keywords": [
+    "minimalism",
+    "code-review",
+    "bloat",
+    "refactoring",
+    "discipline"
+  ]
+}

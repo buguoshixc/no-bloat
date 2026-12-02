@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none" role="img" aria-label="No Bloat logo">
+  <!-- Dual-theme squircle badge with ~11% transparent padding -->
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="#111827" stroke="#64748B" stroke-width="2.5" />
+
+  <!-- Essential kept code bar + verified accent dot -->
+  <rect x="31" y="37" width="46" height="11" rx="5.5" fill="#F8FAFC" />
+  <circle cx="91" cy="42.5" r="5.5" fill="#34D399" />
+
+  <!-- Bloated / redundant lines to be trimmed -->
+  <rect x="31" y="60" width="66" height="10" rx="5" fill="#475569" />
+  <rect x="31" y="81" width="52" height="10" rx="5" fill="#334155" />
+
+  <!-- Minimalist crimson cut slash across bloated lines -->
+  <line x1="29" y1="95" x2="99" y2="55" stroke="#F43F5E" stroke-width="8" stroke-linecap="round" />
+</svg>

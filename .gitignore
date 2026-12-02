@@ -1,0 +1,13 @@
+# Local planning and prompt docs (kept locally, excluded from publish commits)
+no-bloat.md
+no-bloat_prompt.md
+
+# Dependencies and runtime artifacts
+node_modules/
+*.log
+.env
+.env.*
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
